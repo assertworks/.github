@@ -1,0 +1,33 @@
+name: Feature request
+description: Propose a focused improvement with an observable result.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should this solve?
+      description: Describe the affected user, workflow, and current limitation.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would success look like?
+      description: Give concrete examples or acceptance criteria that could be tested.
+    validations:
+      required: true
+  - type: textarea
+    id: approach
+    attributes:
+      label: Suggested approach
+      description: Describe a possible solution if you have one.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and constraints
+      description: Include workarounds, compatibility, performance, or accessibility needs.
+  - type: textarea
+    id: scope
+    attributes:
+      label: Smallest useful change
+      description: What could be delivered first, and what can wait?
