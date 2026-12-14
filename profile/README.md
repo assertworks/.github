@@ -4,11 +4,23 @@
   </a>
 </p>
 
-# Assertworks Open Source
+# Assertworks
 
 [Website](https://assertworks.com) · [Repositories](https://github.com/assertworks?tab=repositories) · [Contribute](https://github.com/assertworks/.github/blob/main/CONTRIBUTING.md) · [Contact](mailto:contact@assertworks.com)
 
-This is the official open source home of [Assertworks](https://assertworks.com), a commercial consulting and implementation firm. Here, Assertworkers share selected tools, code, and ideas from our work that we believe are worth making freely available to the world.
+**Assertworks is a small New York firm that upgrades complex systems.**
+
+We specialize in digital transformation and complex system upgrades: the work where a missed dependency, an outage, or unplanned scope costs the most. We are small by design. You work directly with the people doing the work, and each one is chosen for your engagement.
+
+Our people are seasoned architecture, engineering, automation, and DevOps practitioners, with backgrounds in electrical engineering, mathematics, philosophy, economics, and the liberal arts. Hard system problems are rarely only technical, and we staff for that.
+
+We use AI where it measurably helps the work, and nowhere else.
+
+Before we take on new work, we agree with you on the measures you will judge it by: scope, cost, schedule, and quality. You see them from the first week. When scope changes, you see what the change costs and approve it before anyone starts on it. We can show you how we have run this on past engagements.
+
+## Open source
+
+Here, Assertworkers share selected tools, code, and ideas from our work that we believe are worth making freely available to the world.
 
 **Knowledge grows when we share it freely, explain it clearly, and give others the freedom to question it and build on it.**
 
