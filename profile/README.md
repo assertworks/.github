@@ -8,15 +8,15 @@
 
 [Website](https://assertworks.com) · [Repositories](https://github.com/assertworks?tab=repositories) · [Contribute](https://github.com/assertworks/.github/blob/main/CONTRIBUTING.md) · [Contact](mailto:contact@assertworks.com)
 
-**Assertworks is a small New York firm that upgrades complex systems.**
+**Assertworks is a New York implementation partner for digital transformation and complex system upgrades.**
 
-We specialize in digital transformation and complex system upgrades: the work where a missed dependency, an outage, or unplanned scope costs the most. We are small by design. You work directly with the people doing the work, and each one is chosen for your engagement.
+You already know your strategy. We run the work it takes across your teams, manage the crossfire between them, and build, test, and ship it with you. We help the teams that release your software automate testing and deployment to short-lived test environments, so each change is proven before it goes live.
 
-Our people are seasoned architecture, engineering, automation, and DevOps practitioners, with backgrounds in electrical engineering, mathematics, philosophy, economics, and the liberal arts. Hard system problems are rarely only technical, and we staff for that.
+We are small by design. You work directly with the people doing the work, and each one is chosen for your project. Our people are seasoned architecture, engineering, automation, and DevOps practitioners, with backgrounds in electrical engineering, mathematics, philosophy, economics, and the liberal arts. Hard system problems are rarely only technical, and we staff for that.
 
 We use AI where it measurably helps the work, and nowhere else.
 
-Before we take on new work, we agree with you on the measures you will judge it by: scope, cost, schedule, and quality. You see them from the first week. When scope changes, you see what the change costs and approve it before anyone starts on it. We can show you how we have run this on past engagements.
+Before we take on new work, we agree with you on the measures you will judge it by: scope, cost, schedule, and quality. You see them from the start. When scope changes, you see what the change costs and approve it before anyone starts on it. We can show you how we have run this on past engagements.
 
 ## Open source
 
