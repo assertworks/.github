@@ -8,13 +8,18 @@
 
 [Website](https://assertworks.com) · [Repositories](https://github.com/assertworks?tab=repositories) · [Contribute](https://github.com/assertworks/.github/blob/main/CONTRIBUTING.md) · [Contact](mailto:contact@assertworks.com)
 
-**Assertworks is a New York implementation partner for digital transformation and complex system upgrades.**
+**Reliable delivery for complex systems.**
 
-You already know your strategy. We run the work it takes across your teams, manage the crossfire between them, and build, test, and ship it with you. We help the teams that release your software automate testing and deployment to short-lived test environments, so each change is proven before it goes live.
+Assertworks is a New York implementation partner. We work alongside your teams and the systems you already run, adding AI-native automation where it pays back, so changes reach your customers sooner, fail less often and cost less to fix.
+
+What we do, and how you will know it worked:
+
+- **One plan across your teams.** We connect engineering, testing, release, operations and security into one plan, in one order everyone can see. When priorities collide, the trade-off goes to the person who owns it, early. *Measured by: decisions waiting on an owner, and how long they wait.*
+- **Fewer failed releases.** We help your teams ship smaller changes, each tested automatically in a temporary copy of your systems before it goes live, so more of them work the first time. *Measured by: how often a release is rolled back or patched.*
+- **Problems caught before your customers.** We clear out automation that no longer earns its keep and co-design the tests your systems need, so problems that reach production today are caught at release. *Measured by: problems found after release, and the hours spent fixing them.*
+- **AI that pays back.** We add AI-native automation where it beats the way the work is done today, and it stays only if it does. *Measured by: time and cost per change, before and after.*
 
 We are small by design. You work directly with the people doing the work, and each one is chosen for your project. Our people are seasoned architecture, engineering, automation, and DevOps practitioners, with backgrounds in electrical engineering, mathematics, philosophy, economics, and the liberal arts. Hard system problems are rarely only technical, and we staff for that.
-
-We use AI where it measurably helps the work, and nowhere else.
 
 Before we take on new work, we agree with you on the measures you will judge it by: scope, cost, schedule, and quality. You see them from the start. When scope changes, you see what the change costs and approve it before anyone starts on it. We can show you how we have run this on past engagements.
 
